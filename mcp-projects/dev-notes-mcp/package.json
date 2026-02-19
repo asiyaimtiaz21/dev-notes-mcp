@@ -1,0 +1,16 @@
+{
+  "name": "dev-notes-mcp",
+  "version": "1.0.0",
+  "description": "A simple MCP server for managing developer notes locally",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
